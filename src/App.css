@@ -1,0 +1,11 @@
+body {
+    background-color: black;
+}
+
+.dead-card {
+    background-color: gray;
+}
+
+.dead-image {
+    filter : grayscale(100%);
+}
